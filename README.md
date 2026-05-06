@@ -15,8 +15,8 @@ After enabling GitHub Pages on this repo:
 | File | Purpose |
 |---|---|
 | `index.html` | Landing page linking to privacy and terms |
-| `privacy.html` | Privacy policy for ForgeBorn (GDPR / CCPA) |
-| `terms.html` | Terms of service for ForgeBorn |
+| `privacy.html` | Privacy policy for Emberforge (GDPR / CCPA) |
+| `terms.html` | Terms of service for Emberforge |
 | `styles.css` | Shared styling, brand colours, dark-mode aware |
 
 ## Updating
